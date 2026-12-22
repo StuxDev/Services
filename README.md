@@ -105,6 +105,6 @@ redistribution. Lato and Poppins (`assets/fonts/`) are under the SIL Open Font L
 
 ---
 
-*We build the tools we wished existed. Stux.Dev is a part of the Stux.Group Brand of Companies.*
+*We build the tools we wished existed. Stux.Dev is a part of the Stux.Group brand of businesses.*
 
 Stux.Dev is operated by **Stux Group Ltd**, a company registered in England and Wales (company no. 13160574), registered office 124 City Road, London, EC1V 2NX, England, United Kingdom.
