@@ -3,6 +3,12 @@
 All notable changes to Stux.Dev Services (services.stux.dev) are documented here. This
 project adheres to [Date Versioning](https://datevers.ing) since v26.10.23 (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v26.12.22
+
+### Fixed
+
+- The README's footer carried another Stux.Group brand's old motto, copied over by mistake. It now has Stux.Dev's own line, "We build the tools we wished existed."
+
 ## v26.11.15-1
 
 ### Changed
