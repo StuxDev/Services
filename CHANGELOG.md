@@ -3,6 +3,12 @@
 All notable changes to Stux.Dev Services (services.stux.dev) are documented here. This
 project adheres to [Date Versioning](https://datevers.ing) since v26.10.23 (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v26.12.22-1
+
+### Fixed
+
+- The README footer, CONTRIBUTING and the Privacy Policy called Stux.Group a "Brand of Companies"; it's the Stux.Group brand of businesses.
+
 ## v26.12.22
 
 ### Fixed
